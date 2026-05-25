@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">JC SQLite App</string>
+    <string name="add_hint_name">nombre del pacque</string>
+    <string name="add_cb_favorite"> Marcar como favorito</string>
+    <string name="add_btn_save"> Añadir parque</string>
+    <string name="add_error_save">Error al guardar.</string>
+    <string name="add_field_required"> Obligatocio</string>
+    <string name="dialog_title"> ¿ELiminar parque?</string>
+    <string name="dialog_msg_warning"> Advertencia: Esta accción no podrá reverticse•</string>
+    <string name="dialog_cancel"> Cancelar</string>
+    <string name="dialog_delete">Eliminar</string>
+    <string name="hint_label_park">Nombre del Parque</string>
+    <string name="main_efab_add">Agregar</string>
+    <string name="error_update_park">No se pudo actualizar el parque</string>
+    <string name="success_update_park">Parque actualizado correctamente</string>
+    <string name="btn_text_custom_dialog_cancel">CANCELAR</string>
+    <string name="confirm_dialog_button">ELIMINAR</string>
+    <string name="undeleted_update_park">No se pudo borrar el parque</string>
+    <string name="deleted_update_park">Parque borrado existosamente</string>
+</resources>
